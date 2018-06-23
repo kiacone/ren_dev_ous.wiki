@@ -19,3 +19,6 @@ Team roles based on the first series of tasks that have been assigned:
 Based on our breakdown of tasks; we expect that all members of the team will work with Front End and APIs. Other tasks that will need to be completed are setting up express routes and the database. Owners will be assigned based on priority of the tasks on the project board/issues list. 
 
 ## Project Schedule/Issues List
+GitHub Projects is being used to track our tasks: https://github.com/kiacone/ren_dev_ous/projects/1
+
+In addition to using projects; each task has been added as an issue for ease of assigning owners/other labels if needed. The issues list can be found in the project repo: 
