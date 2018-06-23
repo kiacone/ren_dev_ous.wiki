@@ -9,6 +9,9 @@ We have set up our tasks using a Kanban model. Tasks will be assigned as we go; 
 Our roles going into Week 1 are as follows: 
 
 **Topher** - Material UI, set up initial page routes
+
 **Liz** - Front End - Set up project schedule, draft overview 
+
 **Kristin** - Create wireframes for pages, document authentication flow
+
 **Scott** - Set up Login/Authentication
