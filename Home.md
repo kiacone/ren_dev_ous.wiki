@@ -17,3 +17,5 @@ Team roles based on the first series of tasks that have been assigned:
 **Scott** - Set up Login/Authentication and Logout
 
 Based on our breakdown of tasks; we expect that all members of the team will work with Front End and APIs. Other tasks that will need to be completed are setting up express routes and the database. Owners will be assigned based on priority of the tasks on the project board/issues list. 
+
+## Project Schedule/Issues List: 
