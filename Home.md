@@ -25,4 +25,4 @@ In addition to using projects; each task has been added as an issue for ease of 
 
 ## Design
 A separate page has been created for the design layout details. Click on the following link to navigate to the Wireframes page. 
-
+**ren-dev-ous project wireframes:** https://github.com/kiacone/ren_dev_ous/wiki/Wireframes
