@@ -6,14 +6,14 @@ Ren-dev-ous is a place where people are able to come together virtually to share
 
 We have set up our tasks using a Kanban model. Tasks have been added to the project board with due dates to help with prioritization. Tasks will be assigned as we go; we've assigned some stories to members of the team to get us started. We will work together to ensure that we hit our weekly goals prior to assigning/moving to the next set of tasks. 
 
-Our roles going into Week 1 are as follows: 
+Team roles based on the first series of tasks that have been assigned:
 
-**Topher** - Material UI, set up initial page routes
+**Topher** - Look into Material UI, set up initial page routes (navigation)
 
-**Liz** - Front End - Set up project schedule, draft overview 
+**Liz** - Set up project schedule, draft overview, set up static page for articles 
 
-**Kristin** - Create wireframes for pages, document authentication flow
+**Kristin** - Create wireframes for pages, document authentication flow, start looking into Google Books API
 
-**Scott** - Set up Login/Authentication
+**Scott** - Set up Login/Authentication and Logout
 
 Based on our breakdown of tasks; we expect that all members of the team will work with Front End and APIs. Other tasks that will need to be completed are setting up express routes and the database. Owners will be assigned based on priority of the tasks on the project board/issues list. 
