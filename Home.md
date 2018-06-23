@@ -22,3 +22,7 @@ Based on our breakdown of tasks; we expect that all members of the team will wor
 GitHub Projects is being used to track our tasks: https://github.com/kiacone/ren_dev_ous/projects/1
 
 In addition to using projects; each task has been added as an issue for ease of assigning owners/other labels if needed. The issues list can be found in the project repo: https://github.com/kiacone/ren_dev_ous/issues
+
+## Design
+A separate page has been created for the design layout details. Click on the following link to navigate to the Wireframes page. 
+
